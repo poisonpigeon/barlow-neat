@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barlow Neat Semi Condensed</title>
+<style>
+@font-face{font-family:"Barlow Neat Semi Condensed";src:url("BarlowNeatSemiCondensed%5Bwght%5D.woff2") format("woff2-variations"),url("BarlowNeatSemiCondensed%5Bwght%5D.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:block}
+@font-face{font-family:"Barlow Semi Condensed";src:url("vendor/barlow-semi-condensed/BarlowSemiCondensed-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Noto Sans";src:url("vendor/noto-sans/NotoSans%5Bwdth,wght%5D.woff2") format("woff2-variations"),url("vendor/noto-sans/NotoSans%5Bwdth,wght%5D.woff2") format("woff2");font-weight:100 900;font-stretch:62.5% 100%;font-style:normal;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#faf8ff,#0a0a0a);--ink:light-dark(#241d33,#ededed);--mute:light-dark(#6f6585,#9a9a9a);--rule:light-dark(#e6e0f2,#2c2c2c);--cell:light-dark(#f2eefb,#1c1c1c);--acc:light-dark(#7b5bc9,#ffffff)}
+:root{--s:32px;--c:84px;--w:400}
+html[data-theme=light]{color-scheme:light!important;--bg:#faf8ff;--ink:#241d33;--mute:#6f6585;--rule:#e6e0f2;--cell:#f2eefb;--acc:#7b5bc9}
+html[data-theme=dark]{color-scheme:dark!important;--bg:#0a0a0a;--ink:#ededed;--mute:#9a9a9a;--rule:#2c2c2c;--cell:#1c1c1c;--acc:#ffffff}
+html[data-theme] body{background:var(--bg);color:var(--ink)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Barlow Neat Semi Condensed",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 6px;font-weight:400;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 20px}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-bottom:22px}
+.seg{display:inline-flex;border:0;background:var(--cell);border-radius:8px;overflow:hidden}
+.seg button{font:inherit;font-size:16px;background:none;color:var(--ink);border:0;padding:0 16px;min-height:44px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,.dlb:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+label{display:inline-flex;align-items:center;gap:10px;color:var(--mute);line-height:1;min-height:44px}
+input[type=range]{width:160px;accent-color:var(--acc);min-height:44px;height:44px;margin:0;padding:0;display:block;align-self:center;-webkit-appearance:none;appearance:none;background:none;cursor:pointer;--trk:color-mix(in srgb,var(--mute) 35%,transparent)}
+input[type=range]::-webkit-slider-runnable-track{height:3px;border-radius:1.5px;background:linear-gradient(to right,var(--acc) var(--p,50%),var(--trk) var(--p,50%))}
+input[type=range]::-moz-range-track{height:3px;border-radius:1.5px;background:var(--trk)}
+input[type=range]::-moz-range-progress{height:3px;border-radius:1.5px;background:var(--acc)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:12px;height:26px;margin-top:-11.5px;border:0;border-radius:6px;background:var(--acc);box-shadow:0 1px 3px rgb(0 0 0/.18)}
+input[type=range]::-moz-range-thumb{width:12px;height:26px;border:0;border-radius:6px;background:var(--acc);box-shadow:0 1px 3px rgb(0 0 0/.18)}
+#sz{width:240px}
+output{color:var(--ink);font-variant-numeric:tabular-nums;min-width:5.5ch}
+.row{margin-bottom:28px}
+.row h2{font-size:15px;font-weight:400;color:var(--mute);margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--c,84px),1fr));gap:6px}
+.g{position:relative;background:var(--cell);border-radius:6px;aspect-ratio:1/1.15;display:grid;place-items:center;font-size:var(--s,64px);line-height:1;font-family:var(--fam);font-weight:var(--w)}
+.g::after{content:"";position:absolute;left:8%;right:8%;bottom:28%;border-top:1px solid var(--rule)}
+.g span{position:relative;z-index:1;transform:translateY(-6%)}
+.g.chg{box-shadow:inset 0 0 0 2px var(--acc)}
+.g.chg span{color:var(--acc)}
+.key{font-size:14px;color:var(--mute)}.key b{color:var(--acc);font-weight:400}
+.samp{padding-bottom:18px;margin-bottom:28px;font-family:var(--fam);font-weight:var(--w)}
+.samp p{margin:0 0 10px;overflow-wrap:anywhere}
+.l1{font-size:var(--s);line-height:1.15}.l2{font-size:var(--s);line-height:1.25}.l3{font-size:var(--s);line-height:1.35;max-width:68ch}
+textarea{width:100%;font:inherit;font-family:var(--fam);font-weight:var(--w);font-size:var(--s);line-height:1.2;color:var(--ink);background:var(--cell);border:1px solid var(--rule);border-radius:8px;padding:12px 14px;min-height:96px;resize:vertical;field-sizing:content}
+.foot{color:var(--mute);font-size:14px}.foot a{color:var(--acc)}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--rule);margin:0 0 22px}
+.tabs button{font:inherit;font-size:16px;background:none;color:var(--mute);border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:0 14px;min-height:44px;cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--acc)}
+.plain{font-family:var(--fam);font-weight:var(--w);font-size:var(--s);line-height:1.2;margin:0 0 .25em;overflow-wrap:anywhere}
+.cmp{display:grid;grid-template-columns:auto auto 1fr;gap:12px 28px;align-items:center}
+.cmp .hd{font-size:14px;color:var(--mute)}
+.cmp .gl{font-size:80px;line-height:1.1;font-weight:400}
+.cmp .o{font-family:"Barlow Semi Condensed",sans-serif}
+.cmp .k{font-family:"Barlow Neat Semi Condensed",sans-serif;color:var(--acc)}
+.cmp .d{border-top:0}.cmp .gl .sb{font-weight:600;margin-left:.12em}
+[hidden]{display:none!important}
+.lic{margin:0 0 22px;max-width:68ch}
+.fb{margin-top:36px;max-width:76ch}.fb p,.fb ul{margin:0 0 12px}.fb li{margin-bottom:4px}.fb b{font-weight:600}.fb a{color:var(--acc)}
+.fb .seg{margin:0 0 14px}.fb.noto{font-family:"Noto Sans",sans-serif;font-stretch:82.5%;font-size-adjust:ex-height .506}.fb.noto .seg button{font-family:"Barlow Neat Semi Condensed",sans-serif;font-stretch:normal;font-size-adjust:none}.fb.noto code{font-size-adjust:none}
+.cpw{position:relative}.cpw pre{padding-right:56px}
+.cp{position:absolute;top:6px;right:6px;width:40px;height:40px;display:grid;place-items:center;background:var(--cell);color:var(--mute);border:0;border-radius:8px;cursor:pointer;padding:0}
+.cp:hover{color:var(--ink);background:var(--rule)}.cp .i-ok{display:none}.cp.ok .i-cp{display:none}.cp.ok .i-ok{display:block}.cp.ok{color:var(--acc)}
+#cpm{margin:6px 0 0}#cpm:empty{display:none}
+.fb code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em}
+.fb pre{background:var(--cell);border:1px solid var(--rule);border-radius:8px;padding:12px 14px;overflow-x:auto;margin:0;font-size:14px;line-height:1.5}
+.dr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px 12px;align-items:center;padding:4px 0}
+.dr1{grid-template-columns:auto auto auto;justify-content:start;border:0;flex-wrap:wrap}
+.dn{font-size:22px;line-height:1.2}
+.fl{display:grid;grid-template-columns:minmax(0,1fr) var(--bw,auto);gap:8px 12px;align-items:center}.fl h2{grid-column:1/-1}.fl .dr{display:contents}.fl .dlb{text-align:center}
+@media(min-width:601px){.fl{grid-template-columns:240px var(--bw,auto);justify-content:start}}
+.dlb{font:inherit;font-size:16px;background:var(--cell);color:var(--ink);border:0;border-radius:8px;padding:0 14px;min-height:44px;cursor:pointer;white-space:nowrap}
+.dlb{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.dlb::before{content:"";flex:none;width:16px;height:16px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4v11M7 10l5 5 5-5M5 20h14'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4v11M7 10l5 5 5-5M5 20h14'/%3E%3C/svg%3E") center/contain no-repeat}
+.dlb:hover{background:var(--rule)}
+@media(max-width:600px){.fl{gap:6px 8px}.dr .dn{font-size:17px}.dr .dlb{padding:0 10px;font-size:15px}.dr1{grid-template-columns:1fr}}
+.samp,.samp p,textarea,.plain{transition:font-weight .25s ease,font-size .25s ease}
+@media(prefers-reduced-motion:reduce){.samp,.samp p,textarea,.plain{transition:none}}
+@media(max-width:600px){.cmp{gap:10px 16px}.cmp .gl{font-size:56px}}
+@media(max-width:600px){:root{--c:60px}input[type=range]{width:120px}#sz{width:180px}}
+</style>
+</head>
+<body>
+<main class="band">
+<h1>Barlow Neat Semi Condensed</h1>
+<p class="sub">A customized version of Barlow Semi Condensed: clean, tall, legible Neo grotesque for general purpose use.</p>
+<div class="tabs" role="tablist" aria-label="View">
+  <button id="tSpec" role="tab" aria-selected="true" aria-controls="pSpec">Specimen</button>
+  <button id="tCmp" role="tab" aria-selected="false" aria-controls="pCmp">Changes</button>
+  <button id="tDl" role="tab" aria-selected="false" aria-controls="pDl">Download</button>
+</div>
+<div id="pSpec" role="tabpanel" aria-labelledby="tSpec">
+<div class="ctl">
+  <label for="sz">Size <input id="sz" type="range" min="3" max="120" step="1" value="32"> <output id="szv" for="sz">32 px</output></label>
+  <label for="wt">Weight <input id="wt" type="range" min="100" max="900" step="100" value="400"> <output id="wtv" for="wt">400 Regular</output></label>
+  <div class="seg" id="theme" role="group" aria-label="Color theme"><button data-t="auto" aria-pressed="true">Auto</button><button data-t="light" aria-pressed="false">Light</button><button data-t="dark" aria-pressed="false">Dark</button></div>
+</div>
+<section class="samp">
+  <textarea id="try" aria-label="Your own text" rows="5" spellcheck="false">Sphinx of black quartz, judge my vow.
+Quickly, grab 34,734 units at $4.03 per piece.
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abcdefghijklmnopqrstuvwxyz
+1234567890 · -+_=~!@#%^&amp;*(){}[]|\/:;"'&lt;&gt;?</textarea>
+</section>
+</div>
+<div id="pCmp" role="tabpanel" aria-labelledby="tCmp" hidden>
+<section class="row cmp">
+  <span class="hd">Original</span><span class="hd">Barlow Neat</span><span class="hd">Change</span>
+  <span class="gl o">Q</span><span class="gl k">Q<b class="sb" title="SemiBold">Q</b></span><span class="d">Angled tail for capital Q, intersecting at Medium weight for low-visibility legibility.</span>
+  <span class="gl o">ijäė</span><span class="gl k">ijäė</span><span class="d">Slightly smaller tittles and accent dots for a more formal appearance.</span>
+  <span class="gl o">3</span><span class="gl k">3</span><span class="d">Flat top on 3 replaced with a round upper bowl.</span>
+  <span class="gl o">4</span><span class="gl k">4</span><span class="d">Modified 4 with closed counter and full height stem.</span>
+  <span class="gl o">7</span><span class="gl k">7</span><span class="d">Serif removed from 7 for a cleaner look.</span>
+  <span class="gl o">$</span><span class="gl k">$<b class="sb" title="SemiBold">$</b></span><span class="d">$ altered to use a continuous vertical bar at Medium weight.</span>
+  <span class="gl o">g</span><span class="gl k">g</span><span class="d">Elongated tail for lowercase g.</span>
+</section>
+</div>
+<div id="pDl" role="tabpanel" aria-labelledby="tDl" hidden>
+<p class="lic">Free under the SIL Open Font License 1.1: you may use, modify and redistribute these fonts, but not sell them by themselves, and the license must stay with them. Every download is a ZIP with the TTF and WOFF2 files, OFL.txt and FONTLOG.txt.</p>
+<section class="row">
+  <div class="dr dr1"><a class="dlb" href="download/BarlowNeatSemiCondensed.zip" download>All fonts, license and FONTLOG (.zip)</a>
+</section>
+<section class="row fl">
+  <div class="dr"><span class="dn" style="font-weight:400">Variable</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Variable.zip" download>TTF + WOFF2 (.zip)</a></div>
+  <div class="dr"><span class="dn" style="font-weight:100">100 Thin</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Thin.zip" download>TTF + WOFF2 (.zip)</a></div>
+  <div class="dr"><span class="dn" style="font-weight:200">200 ExtraLight</span><a class="dlb" href="download/BarlowNeatSemiCondensed-ExtraLight.zip" download>TTF + WOFF2 (.zip)</a></div>
+  <div class="dr"><span class="dn" style="font-weight:300">300 Light</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Light.zip" download>TTF + WOFF2 (.zip)</a></div>
+  <div class="dr"><span class="dn" style="font-weight:400">400 Regular</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Regular.zip" download>TTF + WOFF2 (.zip)</a></div>
+  <div class="dr"><span class="dn" style="font-weight:500">500 Medium</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Medium.zip" download>TTF + WOFF2 (.zip)</a></div>
+  <div class="dr"><span class="dn" style="font-weight:600">600 SemiBold</span><a class="dlb" href="download/BarlowNeatSemiCondensed-SemiBold.zip" download>TTF + WOFF2 (.zip)</a></div>
+  <div class="dr"><span class="dn" style="font-weight:700">700 Bold</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Bold.zip" download>TTF + WOFF2 (.zip)</a></div>
+  <div class="dr"><span class="dn" style="font-weight:800">800 ExtraBold</span><a class="dlb" href="download/BarlowNeatSemiCondensed-ExtraBold.zip" download>TTF + WOFF2 (.zip)</a></div>
+  <div class="dr"><span class="dn" style="font-weight:900">900 Black</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Black.zip" download>TTF + WOFF2 (.zip)</a></div>
+</section>
+<section class="row fb">
+  <h2>Language support and fallbacks</h2>
+  <div class="seg" id="fbf" role="group" aria-label="Render this section in"><button data-f="barlow" aria-pressed="true">Barlow Neat</button><button data-f="noto" aria-pressed="false">Noto Sans</button></div>
+  <p>Barlow Neat Semi Condensed covers Latin, including Vietnamese. In localized products that require a fallback, you can use <a href="https://fonts.google.com/noto" target="_blank" rel="noopener">Noto Sans</a> at 82.5% width and 94% size, and Noto Sans CJK at 90% size.</p>
+  <p>Load Noto Sans with <code>size-adjust</code> so only the fallback is scaled, then set the width on the text. Barlow Neat has no width axis, so <code>font-stretch</code> applies only to Noto.</p>
+<div class="cpw"><button class="cp" id="cpb" type="button" aria-label="Copy code" title="Copy code"><svg class="i-cp" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><svg class="i-ok" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>
+<pre id="fbcode"><code>@font-face {
+  font-family: "Noto Sans Fallback";
+  src: url("NotoSans[wdth,wght].woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  size-adjust: 94%;
+}
+@font-face {
+  font-family: "Noto Sans SC Fallback";
+  src: url("NotoSansSC[wght].woff2") format("woff2");
+  font-weight: 100 900;
+  size-adjust: 90%;
+}
+
+body {
+  font-family: "Barlow Neat Semi Condensed", "Noto Sans Fallback",
+    "Noto Sans SC Fallback", "Noto Sans Arabic", "Noto Sans Hebrew",
+    "Noto Sans Devanagari", "Noto Sans Thai", sans-serif;
+  font-stretch: 82.5%;
+}
+
+:lang(el) {
+  font-family: "Noto Sans Fallback", sans-serif;
+}
+:lang(zh-Hant, zh-TW, zh-HK) {
+  font-family: "Barlow Neat Semi Condensed", "Noto Sans TC Fallback", sans-serif;
+}
+:lang(ja) {
+  font-family: "Barlow Neat Semi Condensed", "Noto Sans JP Fallback", sans-serif;
+}
+:lang(ko) {
+  font-family: "Barlow Neat Semi Condensed", "Noto Sans KR Fallback", sans-serif;
+}</code></pre></div>
+<p class="key" id="cpm" role="status"></p>
+</section>
+</div>
+<p class="foot"><a href="https://github.com/poisonpigeon/barlow-neat" target="_blank" rel="noopener">GitHub</a>. Licensed under the <a href="https://openfontlicense.org" target="_blank" rel="noopener">SIL Open Font License</a>, based on <a href="https://github.com/jpt/barlow" target="_blank" rel="noopener">Barlow</a>.</p>
+</main>
+<script>
+{
+const KID='"Barlow Neat Semi Condensed", sans-serif', ORIG='"Barlow Semi Condensed", sans-serif';
+const root=document.documentElement;
+root.style.setProperty('--fam',KID);
+const sz=document.getElementById('sz');
+const szv=document.getElementById('szv');
+const setSz=()=>{const v=+sz.value;szv.textContent=v+' px';root.style.setProperty('--s',v+'px');root.style.setProperty('--c',Math.round(v*1.3)+'px')};
+sz.addEventListener('input',setSz); setSz();
+const wt=document.getElementById('wt'), wtv=document.getElementById('wtv');
+const WN={100:'Thin',200:'ExtraLight',300:'Light',400:'Regular',500:'Medium',600:'SemiBold',700:'Bold',800:'ExtraBold',900:'Black'};
+const setWt=()=>{root.style.setProperty('--w',wt.value);wtv.textContent=wt.value+' '+(WN[wt.value]||'')};
+wt.addEventListener('input',setWt); setWt();
+const fill=r=>r.style.setProperty('--p',(r.value-r.min)/(r.max-r.min)*100+'%');
+document.querySelectorAll('input[type=range]').forEach(r=>{r.addEventListener('input',()=>fill(r));fill(r)});
+const thb=[...document.querySelectorAll('#theme button')];
+const setTheme=t=>{if(t==='auto'){root.removeAttribute('data-theme');root.style.removeProperty('color-scheme')}else{root.setAttribute('data-theme',t);root.style.setProperty('color-scheme',t,'important')}thb.forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));try{localStorage.setItem('bnTheme',t)}catch(e){}};
+thb.forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.t)));
+try{setTheme(localStorage.getItem('bnTheme')||'auto')}catch(e){setTheme('auto')}
+const fbb=[...document.querySelectorAll('#fbf button')], fbs=document.querySelector('.fb');
+fbb.forEach(b=>b.addEventListener('click',()=>{fbs.classList.toggle('noto',b.dataset.f==='noto');fbb.forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+const cpb=document.getElementById('cpb'), cpm=document.getElementById('cpm');
+cpb.addEventListener('click',async()=>{const t=document.querySelector('#fbcode code').textContent;let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch(e){try{const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();ok=document.execCommand('copy');a.remove()}catch(e2){}}cpb.classList.toggle('ok',ok);cpb.setAttribute('aria-label',ok?'Copied':'Copy code');cpm.textContent=ok?'':'Couldn’t copy. Select the code and copy it by hand.';if(ok)setTimeout(()=>{cpb.classList.remove('ok');cpb.setAttribute('aria-label','Copy code')},2000)});
+const tabs=[['tSpec','pSpec'],['tCmp','pCmp'],['tDl','pDl']];
+const show=t=>tabs.forEach(([b,p])=>{const on=b===t;document.getElementById(b).setAttribute('aria-selected',on);document.getElementById(p).hidden=!on});
+tabs.forEach(([b])=>document.getElementById(b).addEventListener('click',()=>show(b)));
+const fls=document.querySelector('.fl'), fbtn=[...fls.querySelectorAll('.dlb')];
+const eqw=()=>{if(document.getElementById('pDl').hidden)return;fls.style.removeProperty('--bw');const w=Math.max(...fbtn.map(b=>b.getBoundingClientRect().width));if(w>0)fls.style.setProperty('--bw',Math.ceil(w)+'px')};
+document.getElementById('tDl').addEventListener('click',eqw);document.fonts.ready.then(eqw);addEventListener('resize',eqw);
+}
+</script>
+</body>
+</html>

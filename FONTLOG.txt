@@ -1,0 +1,47 @@
+FONTLOG for Barlow Neat Semi Condensed
+======================================
+
+This file provides detailed information on the Barlow Neat Semi Condensed font software. This
+information should be distributed along with the Barlow Neat Semi Condensed fonts and any
+derivative works.
+
+
+Basic Font Information
+----------------------
+
+Barlow Neat Semi Condensed is a modified version of Barlow Semi Condensed (version 1.408, the
+Google Fonts build), part of the Barlow family by The Barlow Project Authors
+(https://github.com/jpt/barlow). A handful of glyphs are redrawn; everything else, including
+spacing and kerning, is unchanged.
+
+It comes in nine static weights, 100 Thin to 900 Black (TTF and WOFF2), and one variable font
+with a weight axis from 100 to 900 (TTF and WOFF2).
+
+Barlow is licensed under the SIL Open Font License, Version 1.1 (OFL.txt, included). Its license
+declares no Reserved Font Name. This modified version is released under the same license, under
+its own name, Barlow Neat Semi Condensed. It is not endorsed by The Barlow Project Authors.
+
+
+ChangeLog
+---------
+
+2026-12-05 Barlow Neat Semi Condensed, first release, modified from Barlow Semi Condensed 1.408
+  - Angled tail for capital Q, intersecting at Medium weight for low-visibility legibility.
+  - Slightly smaller tittles and accent dots for a more formal appearance.
+  - Flat top on 3 replaced with a round upper bowl.
+  - Modified 4 with closed counter and full height stem.
+  - Serif removed from 7 for a cleaner look.
+  - $ altered to use a continuous vertical bar at Medium weight.
+  - Elongated tail for lowercase g.
+  - Font names and license fields updated for the new name.
+
+
+Acknowledgements
+----------------
+
+Barlow was created by The Barlow Project Authors (https://github.com/jpt/barlow).
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+Modifications copyright 2026 by The Barlow Neat Authors
+
+Thanks to The Barlow Project Authors for releasing Barlow under the SIL Open Font License,
+which makes modified versions like this one possible.
