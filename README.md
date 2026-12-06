@@ -2,7 +2,7 @@
 
 **[https://poisonpigeon.github.io/barlow-neat/]( https://poisonpigeon.github.io/barlow-neat/)**
 
-Barlow Neat Semi Condensed is a modified version of Barlow Semi Condensed (version 1.408 from Google Fonts), part of the [Barlow](https://github.com/jpt/barlow) font family. It includes a handful of glyph replacements for low-visibility legibility and stylistic preference. It includes a handful of glyph replacements for low-visibility legibility and stylistic preference.  
+Barlow Neat Semi Condensed is a modified version of Barlow Semi Condensed (version 1.408 from Google Fonts), part of the [Barlow](https://github.com/jpt/barlow) font family. It includes a handful of glyph replacements for low-visibility legibility and stylistic preference.
 
 Characteristics: semi-condensed, low-contrast, grotesque, sans-serif, slightly rounded, neutral.  
 
