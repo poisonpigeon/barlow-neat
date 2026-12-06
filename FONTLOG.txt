@@ -14,8 +14,8 @@ Google Fonts build), part of the Barlow family by The Barlow Project Authors
 (https://github.com/jpt/barlow). A handful of glyphs are redrawn; everything else, including
 spacing and kerning, is unchanged.
 
-It comes in nine static weights, 100 Thin to 900 Black (TTF and WOFF2), and one variable font
-with a weight axis from 100 to 900 (TTF and WOFF2).
+It comes in nine static weights, 100 Thin to 900 Black, each upright and italic (TTF and WOFF2),
+and one variable font with a weight axis from 100 to 900 and an italic axis (TTF and WOFF2).
 
 Barlow is licensed under the SIL Open Font License, Version 1.1 (OFL.txt, included). Its license
 declares no Reserved Font Name. This modified version is released under the same license, under
@@ -24,6 +24,25 @@ its own name, Barlow Neat Semi Condensed. It is not endorsed by The Barlow Proje
 
 ChangeLog
 ---------
+
+2026-12-06 Italic a
+  - Italics now use a two-story a, a slanted form of the upright a, where Barlow Semi Condensed
+    italic has a single-story a. The accented a's and a-ogonek follow. The single-story form
+    stays in the font as an unmapped alternate (a.alt). Uprights unchanged.
+
+2026-12-06 Symbols
+  - Added 16 symbols in every weight, upright and italic, and the variable font: arrows
+    (left, up, right, down), the Mac key symbols shift, control, command, option and delete
+    (U+21E7, U+2303, U+2318, U+2325, U+232B), a check mark (U+2713) and the shapes U+25B8, U+25BE,
+    U+25C6, U+25B2, U+25CF and U+25CB. Stroked symbols follow each weight's stem; solid shapes
+    keep one size. The italics keep them upright. No existing glyph changed.
+
+2026-12-06 Italics
+  - Added italics in all nine weights, modified from the Barlow Semi Condensed 1.408 italics with
+    the same changes as the uprights.
+  - The variable font now includes the italics. BarlowNeatSemiCondensed[ital,wght], with a weight
+    axis (100-900) and an italic axis (0 upright, 1 italic), replaces BarlowNeatSemiCondensed[wght].
+    Its uprights are unchanged.
 
 2026-12-05 Barlow Neat Semi Condensed, first release, modified from Barlow Semi Condensed 1.408
   - Angled tail for capital Q, intersecting at Medium weight for low-visibility legibility.

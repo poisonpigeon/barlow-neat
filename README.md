@@ -1,12 +1,12 @@
 # Barlow Neat Semi Condensed
 
-**[https://poisonpigeon.github.io/barlow-neat/]( https://poisonpigeon.github.io/barlow-neat/)**
+**[https://poisonpigeon.github.io/barlow-neat/](https://poisonpigeon.github.io/barlow-neat/)**
 
 Barlow Neat Semi Condensed is a modified version of Barlow Semi Condensed (version 1.408 from Google Fonts), part of the [Barlow](https://github.com/jpt/barlow) font family. It includes a handful of glyph replacements for low-visibility legibility and stylistic preference.
 
 Characteristics: semi-condensed, low-contrast, grotesque, sans-serif, slightly rounded, neutral.  
 
-It is available as a variable font or static fonts from weight 100 to 900.
+It is available as one variable font, with weight and italic axes, or as static fonts from weight 100 to 900, each upright and italic.
 
 Barlow Neat Semi Condensed is not endorsed by The Barlow Project Authors.
 
@@ -57,6 +57,10 @@ Barlow Neat Semi Condensed is not endorsed by The Barlow Project Authors.
       <td><picture><source media="(prefers-color-scheme: dark)" srcset="images/changes/g-dark.png"><img src="images/changes/g-light.png" width="292" alt="g in the original and in Barlow Neat"></picture></td>
       <td>Elongated tail for lowercase g.</td>
     </tr>
+    <tr>
+      <td><picture><source media="(prefers-color-scheme: dark)" srcset="images/changes/a-italic-dark.png"><img src="images/changes/a-italic-light.png" width="292" alt="Italic a in the original (single-storey) and in Barlow Neat (double-storey)"></picture></td>
+      <td>Double-storey italic a, matching the upright for smooth animation between styles.</td>
+    </tr>
   </tbody>
 </table>
 
@@ -64,20 +68,20 @@ Barlow Neat Semi Condensed is not endorsed by The Barlow Project Authors.
 
 Free under the SIL Open Font License 1.1: you may use, modify and redistribute these fonts, but not sell them by themselves, and the license must stay with them. Every download is a ZIP with the TTF and WOFF2 files, OFL.txt and FONTLOG.txt.
 
-**[All fonts, license and FONTLOG (.zip)](download/BarlowNeatSemiCondensed.zip)**
+**[All fonts, license and FONTLOG (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed.zip)**
 
-| Font | Download |
-| --- | --- |
-| Variable | [TTF + WOFF2 (.zip)](download/BarlowNeatSemiCondensed-Variable.zip) |
-| 100 Thin | [TTF + WOFF2 (.zip)](download/BarlowNeatSemiCondensed-Thin.zip) |
-| 200 ExtraLight | [TTF + WOFF2 (.zip)](download/BarlowNeatSemiCondensed-ExtraLight.zip) |
-| 300 Light | [TTF + WOFF2 (.zip)](download/BarlowNeatSemiCondensed-Light.zip) |
-| 400 Regular | [TTF + WOFF2 (.zip)](download/BarlowNeatSemiCondensed-Regular.zip) |
-| 500 Medium | [TTF + WOFF2 (.zip)](download/BarlowNeatSemiCondensed-Medium.zip) |
-| 600 SemiBold | [TTF + WOFF2 (.zip)](download/BarlowNeatSemiCondensed-SemiBold.zip) |
-| 700 Bold | [TTF + WOFF2 (.zip)](download/BarlowNeatSemiCondensed-Bold.zip) |
-| 800 ExtraBold | [TTF + WOFF2 (.zip)](download/BarlowNeatSemiCondensed-ExtraBold.zip) |
-| 900 Black | [TTF + WOFF2 (.zip)](download/BarlowNeatSemiCondensed-Black.zip) |
+| Font | Download | Italic |
+| --- | --- | --- |
+| Variable | [TTF + WOFF2 (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-Variable.zip) | Included |
+| 100 Thin | [TTF + WOFF2 (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-Thin.zip) | [Italic (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-ThinItalic.zip) |
+| 200 ExtraLight | [TTF + WOFF2 (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-ExtraLight.zip) | [Italic (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-ExtraLightItalic.zip) |
+| 300 Light | [TTF + WOFF2 (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-Light.zip) | [Italic (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-LightItalic.zip) |
+| 400 Regular | [TTF + WOFF2 (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-Regular.zip) | [Italic (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-Italic.zip) |
+| 500 Medium | [TTF + WOFF2 (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-Medium.zip) | [Italic (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-MediumItalic.zip) |
+| 600 SemiBold | [TTF + WOFF2 (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-SemiBold.zip) | [Italic (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-SemiBoldItalic.zip) |
+| 700 Bold | [TTF + WOFF2 (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-Bold.zip) | [Italic (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-BoldItalic.zip) |
+| 800 ExtraBold | [TTF + WOFF2 (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-ExtraBold.zip) | [Italic (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-ExtraBoldItalic.zip) |
+| 900 Black | [TTF + WOFF2 (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-Black.zip) | [Italic (.zip)](https://poisonpigeon.github.io/barlow-neat/download/BarlowNeatSemiCondensed-BlackItalic.zip) |
 
 ## Localization guidance
 

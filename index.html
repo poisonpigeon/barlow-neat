@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Barlow Neat Semi Condensed</title>
 <style>
-@font-face{font-family:"Barlow Neat Semi Condensed";src:url("BarlowNeatSemiCondensed%5Bwght%5D.woff2") format("woff2-variations"),url("BarlowNeatSemiCondensed%5Bwght%5D.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:block}
+@font-face{font-family:"Barlow Neat Semi Condensed";src:url("BarlowNeatSemiCondensed%5Bital,wght%5D.woff2") format("woff2-variations"),url("BarlowNeatSemiCondensed%5Bital,wght%5D.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:block}
 @font-face{font-family:"Barlow Semi Condensed";src:url("vendor/barlow-semi-condensed/BarlowSemiCondensed-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Barlow Semi Condensed";src:url("vendor/barlow-semi-condensed/BarlowSemiCondensed-Italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:"Noto Sans";src:url("vendor/noto-sans/NotoSans%5Bwdth,wght%5D.woff2") format("woff2-variations"),url("vendor/noto-sans/NotoSans%5Bwdth,wght%5D.woff2") format("woff2");font-weight:100 900;font-stretch:62.5% 100%;font-style:normal;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#faf8ff,#0a0a0a);--ink:light-dark(#241d33,#ededed);--mute:light-dark(#6f6585,#9a9a9a);--rule:light-dark(#e6e0f2,#2c2c2c);--cell:light-dark(#f2eefb,#1c1c1c);--acc:light-dark(#7b5bc9,#ffffff)}
 :root{--s:32px;--c:84px;--w:400}
@@ -24,6 +25,8 @@ h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 6px;font-weight:40
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 button:focus-visible,input:focus-visible,.dlb:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 label{display:inline-flex;align-items:center;gap:10px;color:var(--mute);line-height:1;min-height:44px}
+label[for=it] i{font-style:normal;font-variation-settings:"ital" 1}
+input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:var(--acc);cursor:pointer}
 input[type=range]{width:160px;accent-color:var(--acc);min-height:44px;height:44px;margin:0;padding:0;display:block;align-self:center;-webkit-appearance:none;appearance:none;background:none;cursor:pointer;--trk:color-mix(in srgb,var(--mute) 35%,transparent)}
 input[type=range]::-webkit-slider-runnable-track{height:3px;border-radius:1.5px;background:linear-gradient(to right,var(--acc) var(--p,50%),var(--trk) var(--p,50%))}
 input[type=range]::-moz-range-track{height:3px;border-radius:1.5px;background:var(--trk)}
@@ -31,6 +34,7 @@ input[type=range]::-moz-range-progress{height:3px;border-radius:1.5px;background
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:12px;height:26px;margin-top:-11.5px;border:0;border-radius:6px;background:var(--acc);box-shadow:0 1px 3px rgb(0 0 0/.18)}
 input[type=range]::-moz-range-thumb{width:12px;height:26px;border:0;border-radius:6px;background:var(--acc);box-shadow:0 1px 3px rgb(0 0 0/.18)}
 #sz{width:240px}
+label[for=wt]{min-width:calc(160px + 10em)}
 output{color:var(--ink);font-variant-numeric:tabular-nums;min-width:5.5ch}
 .row{margin-bottom:28px}
 .row h2{font-size:15px;font-weight:400;color:var(--mute);margin:0 0 8px}
@@ -44,7 +48,7 @@ output{color:var(--ink);font-variant-numeric:tabular-nums;min-width:5.5ch}
 .samp{padding-bottom:18px;margin-bottom:28px;font-family:var(--fam);font-weight:var(--w)}
 .samp p{margin:0 0 10px;overflow-wrap:anywhere}
 .l1{font-size:var(--s);line-height:1.15}.l2{font-size:var(--s);line-height:1.25}.l3{font-size:var(--s);line-height:1.35;max-width:68ch}
-textarea{width:100%;font:inherit;font-family:var(--fam);font-weight:var(--w);font-size:var(--s);line-height:1.2;color:var(--ink);background:var(--cell);border:1px solid var(--rule);border-radius:8px;padding:12px 14px;min-height:96px;resize:vertical;field-sizing:content}
+textarea{width:100%;font:inherit;font-family:var(--fam);font-weight:var(--w);font-variation-settings:"ital" 0;font-size:var(--s);line-height:1.2;color:var(--ink);background:var(--cell);border:1px solid var(--rule);border-radius:8px;padding:12px 14px;min-height:96px;resize:vertical;field-sizing:content}
 .foot{color:var(--mute);font-size:14px}.foot a{color:var(--acc)}
 .tabs{display:flex;gap:4px;border-bottom:1px solid var(--rule);margin:0 0 22px}
 .tabs button{font:inherit;font-size:16px;background:none;color:var(--mute);border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:0 14px;min-height:44px;cursor:pointer}
@@ -55,6 +59,7 @@ textarea{width:100%;font:inherit;font-family:var(--fam);font-weight:var(--w);fon
 .cmp .gl{font-size:80px;line-height:1.1;font-weight:400}
 .cmp .o{font-family:"Barlow Semi Condensed",sans-serif}
 .cmp .k{font-family:"Barlow Neat Semi Condensed",sans-serif;color:var(--acc)}
+.cmp .o.it{font-style:italic}.cmp .k.it{font-variation-settings:"ital" 1}
 .cmp .d{border-top:0}.cmp .gl .sb{font-weight:600;margin-left:.12em}
 [hidden]{display:none!important}
 .lic{margin:0 0 22px;max-width:68ch}
@@ -69,17 +74,18 @@ textarea{width:100%;font:inherit;font-family:var(--fam);font-weight:var(--w);fon
 .dr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px 12px;align-items:center;padding:4px 0}
 .dr1{grid-template-columns:auto auto auto;justify-content:start;border:0;flex-wrap:wrap}
 .dn{font-size:22px;line-height:1.2}
-.fl{display:grid;grid-template-columns:minmax(0,1fr) var(--bw,auto);gap:8px 12px;align-items:center}.fl h2{grid-column:1/-1}.fl .dr{display:contents}.fl .dlb{text-align:center}
-@media(min-width:601px){.fl{grid-template-columns:240px var(--bw,auto);justify-content:start}}
+.fl{display:grid;grid-template-columns:minmax(0,1fr) var(--bw,auto) var(--bw,auto);gap:8px 12px;align-items:center}.fl h2{grid-column:1/-1}.fl .dr{display:contents}.fl .dn{grid-column:1}.fl .dlb{text-align:center}.fl .dlw{grid-column:2/-1}
+@media(min-width:601px){.fl{grid-template-columns:240px var(--bw,auto) var(--bw,auto);justify-content:start}}
 .dlb{font:inherit;font-size:16px;background:var(--cell);color:var(--ink);border:0;border-radius:8px;padding:0 14px;min-height:44px;cursor:pointer;white-space:nowrap}
 .dlb{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
 .dlb::before{content:"";flex:none;width:16px;height:16px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4v11M7 10l5 5 5-5M5 20h14'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4v11M7 10l5 5 5-5M5 20h14'/%3E%3C/svg%3E") center/contain no-repeat}
 .dlb:hover{background:var(--rule)}
 @media(max-width:600px){.fl{gap:6px 8px}.dr .dn{font-size:17px}.dr .dlb{padding:0 10px;font-size:15px}.dr1{grid-template-columns:1fr}}
-.samp,.samp p,textarea,.plain{transition:font-weight .25s ease,font-size .25s ease}
+.samp,.samp p,textarea,.plain{transition:font-weight .25s ease,font-size .25s ease,font-variation-settings .25s ease}
+.ital textarea{font-variation-settings:"ital" 1}
 @media(prefers-reduced-motion:reduce){.samp,.samp p,textarea,.plain{transition:none}}
 @media(max-width:600px){.cmp{gap:10px 16px}.cmp .gl{font-size:56px}}
-@media(max-width:600px){:root{--c:60px}input[type=range]{width:120px}#sz{width:180px}}
+@media(max-width:600px){:root{--c:60px}input[type=range]{width:120px}#sz{width:180px}label[for=wt]{min-width:calc(120px + 10em)}}
 </style>
 </head>
 <body>
@@ -95,6 +101,7 @@ textarea{width:100%;font:inherit;font-family:var(--fam);font-weight:var(--w);fon
 <div class="ctl">
   <label for="sz">Size <input id="sz" type="range" min="3" max="120" step="1" value="32"> <output id="szv" for="sz">32 px</output></label>
   <label for="wt">Weight <input id="wt" type="range" min="100" max="900" step="100" value="400"> <output id="wtv" for="wt">400 Regular</output></label>
+  <label for="it"><input id="it" type="checkbox"> <i>Italic</i></label>
   <div class="seg" id="theme" role="group" aria-label="Color theme"><button data-t="auto" aria-pressed="true">Auto</button><button data-t="light" aria-pressed="false">Light</button><button data-t="dark" aria-pressed="false">Dark</button></div>
 </div>
 <section class="samp">
@@ -115,6 +122,7 @@ abcdefghijklmnopqrstuvwxyz
   <span class="gl o">7</span><span class="gl k">7</span><span class="d">Serif removed from 7 for a cleaner look.</span>
   <span class="gl o">$</span><span class="gl k">$<b class="sb" title="SemiBold">$</b></span><span class="d">$ altered to use a continuous vertical bar at Medium weight.</span>
   <span class="gl o">g</span><span class="gl k">g</span><span class="d">Elongated tail for lowercase g.</span>
+  <span class="gl o it">a</span><span class="gl k it">a</span><span class="d">Double-storey italic a, matching the upright for smooth animation between styles.</span>
 </section>
 </div>
 <div id="pDl" role="tabpanel" aria-labelledby="tDl" hidden>
@@ -123,16 +131,16 @@ abcdefghijklmnopqrstuvwxyz
   <div class="dr dr1"><a class="dlb" href="download/BarlowNeatSemiCondensed.zip" download>All fonts, license and FONTLOG (.zip)</a>
 </section>
 <section class="row fl">
-  <div class="dr"><span class="dn" style="font-weight:400">Variable</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Variable.zip" download>TTF + WOFF2 (.zip)</a></div>
-  <div class="dr"><span class="dn" style="font-weight:100">100 Thin</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Thin.zip" download>TTF + WOFF2 (.zip)</a></div>
-  <div class="dr"><span class="dn" style="font-weight:200">200 ExtraLight</span><a class="dlb" href="download/BarlowNeatSemiCondensed-ExtraLight.zip" download>TTF + WOFF2 (.zip)</a></div>
-  <div class="dr"><span class="dn" style="font-weight:300">300 Light</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Light.zip" download>TTF + WOFF2 (.zip)</a></div>
-  <div class="dr"><span class="dn" style="font-weight:400">400 Regular</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Regular.zip" download>TTF + WOFF2 (.zip)</a></div>
-  <div class="dr"><span class="dn" style="font-weight:500">500 Medium</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Medium.zip" download>TTF + WOFF2 (.zip)</a></div>
-  <div class="dr"><span class="dn" style="font-weight:600">600 SemiBold</span><a class="dlb" href="download/BarlowNeatSemiCondensed-SemiBold.zip" download>TTF + WOFF2 (.zip)</a></div>
-  <div class="dr"><span class="dn" style="font-weight:700">700 Bold</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Bold.zip" download>TTF + WOFF2 (.zip)</a></div>
-  <div class="dr"><span class="dn" style="font-weight:800">800 ExtraBold</span><a class="dlb" href="download/BarlowNeatSemiCondensed-ExtraBold.zip" download>TTF + WOFF2 (.zip)</a></div>
-  <div class="dr"><span class="dn" style="font-weight:900">900 Black</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Black.zip" download>TTF + WOFF2 (.zip)</a></div>
+  <div class="dr"><span class="dn" style="font-weight:400">Variable</span><a class="dlb dlw" href="download/BarlowNeatSemiCondensed-Variable.zip" download aria-label="Variable, Upright and Italic (.zip)">Upright + Italic</a></div>
+  <div class="dr"><span class="dn" style="font-weight:100">100 Thin</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Thin.zip" download aria-label="100 Thin Upright (.zip)">Upright</a><a class="dlb" href="download/BarlowNeatSemiCondensed-ThinItalic.zip" download aria-label="100 Thin Italic (.zip)">Italic</a></div>
+  <div class="dr"><span class="dn" style="font-weight:200">200 ExtraLight</span><a class="dlb" href="download/BarlowNeatSemiCondensed-ExtraLight.zip" download aria-label="200 ExtraLight Upright (.zip)">Upright</a><a class="dlb" href="download/BarlowNeatSemiCondensed-ExtraLightItalic.zip" download aria-label="200 ExtraLight Italic (.zip)">Italic</a></div>
+  <div class="dr"><span class="dn" style="font-weight:300">300 Light</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Light.zip" download aria-label="300 Light Upright (.zip)">Upright</a><a class="dlb" href="download/BarlowNeatSemiCondensed-LightItalic.zip" download aria-label="300 Light Italic (.zip)">Italic</a></div>
+  <div class="dr"><span class="dn" style="font-weight:400">400 Regular</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Regular.zip" download aria-label="400 Regular Upright (.zip)">Upright</a><a class="dlb" href="download/BarlowNeatSemiCondensed-Italic.zip" download aria-label="400 Regular Italic (.zip)">Italic</a></div>
+  <div class="dr"><span class="dn" style="font-weight:500">500 Medium</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Medium.zip" download aria-label="500 Medium Upright (.zip)">Upright</a><a class="dlb" href="download/BarlowNeatSemiCondensed-MediumItalic.zip" download aria-label="500 Medium Italic (.zip)">Italic</a></div>
+  <div class="dr"><span class="dn" style="font-weight:600">600 SemiBold</span><a class="dlb" href="download/BarlowNeatSemiCondensed-SemiBold.zip" download aria-label="600 SemiBold Upright (.zip)">Upright</a><a class="dlb" href="download/BarlowNeatSemiCondensed-SemiBoldItalic.zip" download aria-label="600 SemiBold Italic (.zip)">Italic</a></div>
+  <div class="dr"><span class="dn" style="font-weight:700">700 Bold</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Bold.zip" download aria-label="700 Bold Upright (.zip)">Upright</a><a class="dlb" href="download/BarlowNeatSemiCondensed-BoldItalic.zip" download aria-label="700 Bold Italic (.zip)">Italic</a></div>
+  <div class="dr"><span class="dn" style="font-weight:800">800 ExtraBold</span><a class="dlb" href="download/BarlowNeatSemiCondensed-ExtraBold.zip" download aria-label="800 ExtraBold Upright (.zip)">Upright</a><a class="dlb" href="download/BarlowNeatSemiCondensed-ExtraBoldItalic.zip" download aria-label="800 ExtraBold Italic (.zip)">Italic</a></div>
+  <div class="dr"><span class="dn" style="font-weight:900">900 Black</span><a class="dlb" href="download/BarlowNeatSemiCondensed-Black.zip" download aria-label="900 Black Upright (.zip)">Upright</a><a class="dlb" href="download/BarlowNeatSemiCondensed-BlackItalic.zip" download aria-label="900 Black Italic (.zip)">Italic</a></div>
 </section>
 <section class="row fb">
   <h2>Language support and fallbacks</h2>
@@ -191,6 +199,9 @@ const wt=document.getElementById('wt'), wtv=document.getElementById('wtv');
 const WN={100:'Thin',200:'ExtraLight',300:'Light',400:'Regular',500:'Medium',600:'SemiBold',700:'Bold',800:'ExtraBold',900:'Black'};
 const setWt=()=>{root.style.setProperty('--w',wt.value);wtv.textContent=wt.value+' '+(WN[wt.value]||'')};
 wt.addEventListener('input',setWt); setWt();
+const it=document.getElementById('it');
+const setIt=()=>root.classList.toggle('ital',it.checked);
+it.addEventListener('change',setIt); setIt();
 const fill=r=>r.style.setProperty('--p',(r.value-r.min)/(r.max-r.min)*100+'%');
 document.querySelectorAll('input[type=range]').forEach(r=>{r.addEventListener('input',()=>fill(r));fill(r)});
 const thb=[...document.querySelectorAll('#theme button')];
@@ -204,7 +215,7 @@ cpb.addEventListener('click',async()=>{const t=document.querySelector('#fbcode c
 const tabs=[['tSpec','pSpec'],['tCmp','pCmp'],['tDl','pDl']];
 const show=t=>tabs.forEach(([b,p])=>{const on=b===t;document.getElementById(b).setAttribute('aria-selected',on);document.getElementById(p).hidden=!on});
 tabs.forEach(([b])=>document.getElementById(b).addEventListener('click',()=>show(b)));
-const fls=document.querySelector('.fl'), fbtn=[...fls.querySelectorAll('.dlb')];
+const fls=document.querySelector('.fl'), fbtn=[...fls.querySelectorAll('.dlb:not(.dlw)')];
 const eqw=()=>{if(document.getElementById('pDl').hidden)return;fls.style.removeProperty('--bw');const w=Math.max(...fbtn.map(b=>b.getBoundingClientRect().width));if(w>0)fls.style.setProperty('--bw',Math.ceil(w)+'px')};
 document.getElementById('tDl').addEventListener('click',eqw);document.fonts.ready.then(eqw);addEventListener('resize',eqw);
 }
